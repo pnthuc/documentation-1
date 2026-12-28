@@ -201,7 +201,9 @@ Query and manage user account state.
 Response includes `syncStatus` (`blockNumber` + `timestamp`).
 
 :::note Naming legacy
-The field name `initialMarginWithLeverage` predates Boros's UI redesign — the on-chain `IM Factor` (sometimes called `kIM` or `IMRatio`) used to be surfaced to users as "leverage", but the UI no longer exposes a leverage knob. The API field name is unchanged for backwards compatibility; semantically it is just "initial margin after the IM Factor is applied". Traders now see [Rate Sensitivity and Daily Volatility](https://docs.pendle.finance/boros-docs/risk-parameters/margin-and-liquidations/) instead.
+The field name `initialMarginWithLeverage` predates Boros's UI redesign — the on-chain `IM Factor` (sometimes called `kIM` or `IMRatio`) used to be surfaced to users as "leverage", but the UI no longer exposes a leverage knob. The API field name is unchanged for backwards compatibility; semantically it is just "initial margin after the IM Factor is applied". Traders now see [Rate Sensitivity and Daily Volatility](https://docs.pendle.finance/boros-docs/boros-systems/margin-and-liquidations) instead.
+
+For comparing Arbitrum RPC and API providers when integrating with Boros, see the [Chain.Love Arbitrum APIs directory](https://arbitrum.chain.love/toolbox/apis).
 :::
 
 #### Active Positions
